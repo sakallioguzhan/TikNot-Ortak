@@ -241,7 +241,6 @@
           role: params.get("role") === "A" ? "A" : "B"
         };
         localStorage.setItem(STORAGE_KEY, JSON.stringify(fromLink));
-        history.replaceState({}, "", location.pathname);
         return fromLink;
       }
       try {
