@@ -1,0 +1,7 @@
+*.iml
+.gradle
+/android/local.properties
+/.idea
+.DS_Store
+/android/build
+/android/app/build
