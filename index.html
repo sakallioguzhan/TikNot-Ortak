@@ -263,13 +263,7 @@
       }
       return h;
     }
-      return {
-        "apikey": config.key,
-        "Authorization": `Bearer ${config.key}`,
-        "x-room-code": config.room,
-        "Content-Type": "application/json"
-      };
-    }
+    
 
     async function fetchTasks() {
       if (!isConfigured()) {
