@@ -281,7 +281,7 @@
         document.getElementById("syncText").textContent = "Güncel " + new Date().toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
         render();
       } catch (err) {
-        document.getElementById("syncText").textContent = "Bağlantı hatası";
+       document.getElementById("syncText").textContent = "Hata: " + err.message;
       }
     }
 
