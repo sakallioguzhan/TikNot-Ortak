@@ -254,6 +254,15 @@
     function isConfigured() { return !!(config.url && config.key && config.room); }
 
     function headers() {
+      const h = {
+        "apikey": config.key,
+        "Content-Type": "application/json"
+      };
+      if (config.key.startsWith("eyJ")) {
+        h["Authorization"] = `Bearer ${config.key}`;
+      }
+      return h;
+    }
       return {
         "apikey": config.key,
         "Authorization": `Bearer ${config.key}`,
